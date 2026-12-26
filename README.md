@@ -1,11 +1,11 @@
 # 🚀 Data Structures & Algorithms (LeetCode)
 
-Welcome to my DSA repository! Here, I track my daily problem-solving journey, algorithmic thinking, and optimized implementations in **C++**.
+Welcome to my DSA repository! Here, I track my daily problem-solving journey, algorithmic thinking, and optimized implementations in **java**.
 
 ---
 
 ### 📌 About This Repository
-* **Primary Language:** C++ (C++17 / C++20)
+* **Primary Language:** java (C++17 / C++20)
 * **Goal:** Master core DSA concepts, time-space trade-offs, and ace coding interviews.
 * **Auto-Sync:** All solutions, complexities, and problem descriptions are automatically committed via [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0).
 
