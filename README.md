@@ -44,6 +44,7 @@ Every solved problem resides in its dedicated directory named with its LeetCode 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0018-4sum) |
 | [0053-maximum-subarray](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0053-maximum-subarray) |
@@ -75,6 +76,7 @@ Every solved problem resides in its dedicated directory named with its LeetCode 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0075-sort-colors) |
@@ -96,4 +98,8 @@ Every solved problem resides in its dedicated directory named with its LeetCode 
 |  |
 | ------- |
 | [2553-separate-the-digits-in-an-array](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/2553-separate-the-digits-in-an-array) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
