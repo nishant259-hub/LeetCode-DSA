@@ -44,6 +44,7 @@ Every solved problem resides in its dedicated directory named with its LeetCode 
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0018-4sum) |
 | [0053-maximum-subarray](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0075-sort-colors) |
@@ -74,11 +75,13 @@ Every solved problem resides in its dedicated directory named with its LeetCode 
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0075-sort-colors) |
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0075-sort-colors) |
 ## Quicksort
