@@ -52,6 +52,7 @@ Every solved problem resides in its dedicated directory named with its LeetCode 
 | [0075-sort-colors](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0136-single-number) |
+| [0240-search-a-2d-matrix-ii](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [2553-separate-the-digits-in-an-array](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/2553-separate-the-digits-in-an-array) |
 ## Bit Manipulation
 |  |
@@ -74,6 +75,7 @@ Every solved problem resides in its dedicated directory named with its LeetCode 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0053-maximum-subarray) |
+| [0240-search-a-2d-matrix-ii](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0240-search-a-2d-matrix-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -107,8 +109,10 @@ Every solved problem resides in its dedicated directory named with its LeetCode 
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0074-search-a-2d-matrix) |
+| [0240-search-a-2d-matrix-ii](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0240-search-a-2d-matrix-ii) |
 ## Matrix
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0074-search-a-2d-matrix) |
+| [0240-search-a-2d-matrix-ii](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0240-search-a-2d-matrix-ii) |
 <!---LeetCode Topics End-->
