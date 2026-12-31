@@ -128,4 +128,8 @@ Every solved problem resides in its dedicated directory named with its LeetCode 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0238-product-of-array-except-self) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
