@@ -117,6 +117,7 @@ Every solved problem resides in its dedicated directory named with its LeetCode 
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0240-search-a-2d-matrix-ii) |
+| [0278-first-bad-version](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0278-first-bad-version) |
 ## Matrix
 |  |
 | ------- |
@@ -144,4 +145,8 @@ Every solved problem resides in its dedicated directory named with its LeetCode 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
