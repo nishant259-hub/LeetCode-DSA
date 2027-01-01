@@ -126,6 +126,7 @@ Every solved problem resides in its dedicated directory named with its LeetCode 
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0073-set-matrix-zeroes](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0073-set-matrix-zeroes) |
 ## Prefix Sum
 |  |
@@ -135,4 +136,12 @@ Every solved problem resides in its dedicated directory named with its LeetCode 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/1791-find-center-of-star-graph) |
+## String
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
