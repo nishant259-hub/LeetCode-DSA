@@ -1,11 +1,9 @@
 class Solution {
     public List<Integer> spiralOrder(int[][] matrix) {
-        int m = matrix.length;
-        int n = matrix[0].length;
         int startrow = 0;
-        int endrow = m-1;
+        int endrow = matrix.length-1;
         int startcol = 0;
-        int endcol = n-1;
+        int endcol = matrix[0].length-1;
         List<Integer> result = new ArrayList<>();
         while(startrow<=endrow && startcol<=endcol){
 
