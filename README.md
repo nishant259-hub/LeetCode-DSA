@@ -129,6 +129,7 @@ Every solved problem resides in its dedicated directory named with its LeetCode 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0073-set-matrix-zeroes](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0073-set-matrix-zeroes) |
+| [1796-second-largest-digit-in-a-string](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/1796-second-largest-digit-in-a-string) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -141,6 +142,7 @@ Every solved problem resides in its dedicated directory named with its LeetCode 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [1796-second-largest-digit-in-a-string](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/1796-second-largest-digit-in-a-string) |
 ## Sliding Window
 |  |
 | ------- |
