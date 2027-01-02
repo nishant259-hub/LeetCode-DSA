@@ -49,6 +49,7 @@ Every solved problem resides in its dedicated directory named with its LeetCode 
 | [0018-4sum](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0031-next-permutation) |
 | [0053-maximum-subarray](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0056-merge-intervals) |
 | [0073-set-matrix-zeroes](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0074-search-a-2d-matrix) |
@@ -107,6 +108,7 @@ Every solved problem resides in its dedicated directory named with its LeetCode 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0054-spiral-matrix) |
 | [2553-separate-the-digits-in-an-array](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/2553-separate-the-digits-in-an-array) |
 ## Greedy
 |  |
@@ -121,6 +123,7 @@ Every solved problem resides in its dedicated directory named with its LeetCode 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/nishant259-hub/LeetCode-DSA/tree/master/0240-search-a-2d-matrix-ii) |
